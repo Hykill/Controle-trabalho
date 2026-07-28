@@ -4,6 +4,9 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class Server {
+
+    private int volume = 0;
+
     public String ligar() {
         return "Ligando";
     }
@@ -13,11 +16,11 @@ public class Server {
     }
 
     public String Aumentarvolume(){
-        return "Volume aumentado";
+        return controleVolume(1);
     }
 
     public String Diminuirvolume(){
-        return "Volume diminuido";
+        return controleVolume(0);
     }
 
     public String Mudarcanal(){
@@ -43,4 +46,19 @@ public class Server {
     public String Setabaixo(){
         return "Foi para baixo";
     }
+
+    private String controleVolume(int acao){
+        if(acao == 1){
+            this.volume++;
+            return "Você aumentou o volume em " + this.volume;
+        }else{
+            if(this.volume == 0){
+                return "O volume já esta no minimo: " + this.volume;
+            }
+            this.volume--;
+            return "Você diminuiu o volume em " + this.volume;
+        }
+        
+    }
+
 }
