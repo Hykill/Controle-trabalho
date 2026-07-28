@@ -7,55 +7,56 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class Controle {
+
     @Autowired
     private Server server;
 
-    @GetMapping("/Ligar")
+    @GetMapping("/ligar")
     public String ligar() {
         return server.ligar();
     }
 
-    @GetMapping("/Desligar")
+    @GetMapping("/desligar")
     public String desligar(){
         return server.desligar();
     }
 
-    @GetMapping("/Aumentarvolume")
-    public String Aumentarvolume(){
+    @GetMapping("/aumentar/volume")
+    public String aumentarVolume(){
         return server.Aumentarvolume();
     }
 
-    @GetMapping("/Diminuirvolume")
-    public String Diminuirvolume(){
+    @GetMapping("/diminuir/volume")
+    public String diminuirVolume(){
         return server.Diminuirvolume();
     }
     
-    @GetMapping("/Mudarcanal")
+    @GetMapping("/mudarcanal")
     public String Mudarcanal(){
         return server.Mudarcanal();
     }
 
-    @GetMapping("/Silenciar")
+    @GetMapping("/silenciar")
     public String Silenciar(){
         return server.Silenciar();
     }
 
-    @GetMapping("/Setadireita")
+    @GetMapping("/setadireita")
     public String Setadireita(){
         return server.Setadireira();
     }
 
-    @GetMapping("/Setaesquerda")
+    @GetMapping("/setaesquerda")
     public String Setaesquerda(){
         return server.Setaesquerda();
     }
 
-    @GetMapping("/Setacima")
+    @GetMapping("/setacima")
     public String Setacima(){
         return server.Setacima();
     }
 
-    @GetMapping("/Setabaixo")
+    @GetMapping("/setabaixo")
     public String Setabaixo(){
         return server.Setabaixo();
     }
